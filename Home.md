@@ -76,11 +76,11 @@ The filters available are the elements of the units.
 
 Note: This feature can be used to find the BIS/most optimal sub units for a unit based on the inventory.
 
-#### Unit Exclusion
-This feature allows the exclusion of units from the single unit sub optimization.
-1. Click on the Unit Exclusion button on the navbar
-2. Select the units to be excluded
-3. The web app will perform calculations without the units selected.
+~~#### Unit Exclusion [Not Implemented yet]~~
+~~This feature allows the exclusion of units from the single unit sub optimization.~~
+~~1. Click on the Unit Exclusion button on the navbar~~
+~~2. Select the units to be excluded~~
+~~3. The web app will perform calculations without the units selected.~~
 
 ### Optimize Team
 This feature is the ultimate tool for lazy players. This feature is added after the implementation of the Optimize Team (Slow) feature. It provides the best sub unit combination based on the 5 selected main units and selected criteria to optimize. 
