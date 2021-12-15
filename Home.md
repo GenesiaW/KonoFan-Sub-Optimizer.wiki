@@ -10,7 +10,7 @@ Note: The web app is considered an upgrade compared to the original spreadsheet 
     - Inventory is stored locally on the device's browser's localStorage
     - Inventory code system is used as a method to transfer inventory data between devices.
 
-2. [Sub Unit Optimization](#sub-optimizer)
+2. [Sub Unit Optimization](#sub-unit-optimization)
     - [Single Unit Sub Optimization](#single-unit-sub-optimizer)
     - [Team Optimization](#optimize-team)
     - [Team Optimization (Slow)](#optimize-team-slow)
@@ -48,7 +48,7 @@ As of Ver. 2.1.0, import/export inventory has been added. To access it go to Mor
 2. Paste the google sheets inventory code into cell G1 and the web app inventory code will be shown in cell G10
 3. Copy the web app inventory code and follow the steps in the above 
 
-## Sub Sub Unit Optimization
+## Sub Unit Optimization
 Starting off at the homepage, there is a table on the right shows the results for single unit sub optimization. The 4 categories listed are:
 
 1. Max Physical Attack
