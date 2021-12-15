@@ -74,6 +74,8 @@ This section provides the details on how to use the single unit sub optimizer (w
 
 The filters available are the elements of the units.
 
+Note: This feature can be used to find the BIS/most optimal sub units for a unit based on the inventory.
+
 #### Unit Exclusion
 This feature allows the exclusion of units from the single unit sub optimization.
 1. Click on the Unit Exclusion button on the navbar
@@ -108,4 +110,4 @@ Note:
 - The new optimize team feature is way better, so Optimize Team (Slow) is not advisable to be used unless you know what you're doing
 
 ## Changelog
-This feature shows the brief changes made to the web app.
+This feature shows the brief changes made to the web app.(... To be continued)
