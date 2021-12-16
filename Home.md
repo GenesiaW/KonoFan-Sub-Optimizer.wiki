@@ -15,6 +15,9 @@ Note: The web app is considered an upgrade compared to the original spreadsheet 
     - [Team Optimization](#optimize-team)
     - [Team Optimization (Slow)](#optimize-team-slow)
 
+3. [Settings](#settings)
+    - Optimize Megumin by Super
+
 ## Getting Started (Inventory Management)
 In order for the web app to suggest the correct most optimal subunits, in-game inventory must first be entered into the web app. 
 
@@ -108,6 +111,10 @@ Note:
 - This feature requires user to know the game well enough and whether if the subsequent member will be used as a sub unit for the first unit. Followed by ordering them in the correct sequence
 - This feature does not filter same unit from the unit selection
 - The new optimize team feature is way better, so Optimize Team (Slow) is not advisable to be used unless you know what you're doing
+
+## Settings
+1. Optimize Megumin by Super
+- This sets the sub optimizer to optimize Megumin for super damage. 
 
 ## Changelog
 This feature shows the brief changes made to the web app.(... To be continued)
