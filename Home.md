@@ -1,7 +1,7 @@
 # KonoFan Sub Optimizer Wiki
 Welcome to the KonoFan Sub Optimizer Wiki. The KonoFan Sub Optimizer is a web app that suggests subunits for a chosen unit based on the inventory. The primary goal of the web app is to help users, especially beginners facing the problem of not knowing which subunits to choose. The web app performs iterative calculations and provides the most optimal subunits combination.
 
-The features of the web app will be explained in detail in this wiki.
+The features of the web app will be explained in detail in this wiki. The web app is best viewed on desktop or in landscape mode on mobile.
 
 Note: The web app is considered an upgrade compared to the original spreadsheet version as the spreadsheet version was hard to use on mobile and requires a google account. I can be contacted over at the unofficial discord channel with the handle DarkestSky. 
 
