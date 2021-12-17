@@ -5,16 +5,16 @@ The features of the web app will be explained in detail in this wiki. The web ap
 Note: The web app is considered an upgrade compared to the original spreadsheet version as the spreadsheet version was hard to use on mobile and requires a google account. I can be contacted over at the unofficial discord channel with the handle DarkestSky. 
 
 ## Features
-1. [Inventory Management](/Getting-Started-(Inventory-Management))
+1. [Inventory Management](../wiki/Getting-Started-(Inventory-Management))
     - Inventory is stored locally on the device's browser's localStorage
     - Inventory code system is used as a method to transfer inventory data between devices.
 
-2. [Sub Unit Optimization](/Sub-Unit-Optimization)
-    - [Single Unit Sub Optimization](/Sub-Unit-Optimization#single-unit-sub-optimizer)
-    - [Team Optimization](/Sub-Unit-Optimization#optimize-team)
-    - [Team Optimization (Slow)](/Sub-Unit-Optimization#optimize-team-slow)
+2. [Sub Unit Optimization](../wiki/Sub-Unit-Optimization)
+    - [Single Unit Sub Optimization](../wiki/Sub-Unit-Optimization#single-unit-sub-optimizer)
+    - [Team Optimization](../wiki/Sub-Unit-Optimization#optimize-team)
+    - [Team Optimization (Slow)](../wiki/Sub-Unit-Optimization#optimize-team-slow)
 
-3. [Settings](/Settings)
+3. [Settings](../wiki/Settings)
     - Optimize Megumin by Super
     - Optimize All Units by Super
       - Optimize By Super V2
