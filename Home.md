@@ -16,3 +16,5 @@ Note: The web app is considered an upgrade compared to the original spreadsheet 
 
 3. [Settings](../Settings)
     - Optimize Megumin by Super
+    - Optimize All Units by Super
+      - Optimize By Super V2
