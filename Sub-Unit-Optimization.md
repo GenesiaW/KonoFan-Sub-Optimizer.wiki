@@ -25,7 +25,7 @@ The filters available are the elements of the units.
 
 Note: This feature can be used to find the BIS/most optimal sub units for a unit based on the inventory.
 
-### Unit Exclusion [Not Implemented yet]~~
+### Unit Exclusion
 This feature allows the exclusion of units from single unit sub optimization.
 1. Click on the Unit Exclusion button on the navbar
 2. Select the units to be excluded
