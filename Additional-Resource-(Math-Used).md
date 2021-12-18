@@ -50,7 +50,7 @@ The results is still the same and the order does not change.
 ### Elemental Resistances Mitigation/Others
 ![erm](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/erm1.PNG)
 
-Element Bonus refers to enemy receiving extra damage from elements that they are weak too. 
+Element Bonus refers to enemy receiving extra damage from elements that they are weak to. 
 
 Element Resist refers to the % elemental resistances that the enemy have
 
@@ -75,7 +75,7 @@ To study why the bonus stats do not matter, we will need to explore 2 cases.
 1. The most optimal setup and 2nd most optimal setup has the same trait bonuses but different stats
 2. The most optimal setup and the 2nd most optimal setup have different trait bonuses but same stats
 
-Case 1: Same Trait Bonus
+Case 1: Same Trait Bonus with Different Stats
 
 |         | Trait Bonus | Stats | Bonus Stats from Affinity/Trials | Total Stats |
 | ------- | ----------- | ----- | -------------------------------- | ----------- |
@@ -86,7 +86,7 @@ Case 1: Same Trait Bonus
 
 As seen, bonus stats do not affect the order when trait bonus are the same and the difference between most optimal and 2nd most optimal setup is the same.
 
-Case 2: Different Trait Bonus
+Case 2: Different Trait Bonus with Same Stats
 
 |         | Trait Bonus | Stats | Bonus Stats from Affinity/Trials | Total Stats |
 | ------- | ----------- | ----- | -------------------------------- | ----------- |
