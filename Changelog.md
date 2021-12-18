@@ -1,0 +1,40 @@
+This section covers the changes that have been made to the web app over the various versions.
+
+## Version 2.3.0
+- Added traits of units to all table of results
+- Added Unit Exclusion, allowing exclusion of units, however, it may be slow on lower specs devices
+- Added Toggle to Optimize all units by Super Element (Realized that OG Wiz > PJ Wiz, as it is an increase of about 145.3 super damage in return of 7 less damage on all skills)
+- Added Toggle to optimize all units by Super V2 Element (Not Released in Global Yet)
+- Fixed Bug where Fire subs will be used on Rem when Optimize Megumin based on Super is turned on
+
+## Version 2.2.1
+- Added Toggle to Optimize Megumin based on Super Element
+- Added Performance Tracking of web app (Through Google Analytics)
+- Added privacy policy
+
+## Version 2.1.0
+- Added Optimize Team, allows optimization of team after selecting criteria to optimize by
+- Renamed optimize team of ver 2.0.0 to optimize team (slow)
+- Added Import/Export Inventory system
+- Added Guide which links to this wiki
+- Added Version Number to navbar
+- Removed Import Inventory(sheets), sheets user will need to convert their inventory code to the web app version
+
+## Version 2.0.0
+- Added stats of the 4 Xmas units
+- Added optimize team to enable optimization of 5 Units at once
+- Added changelog for documenting changes in web app
+- Added Rank Selection for optimal setup. This enables the selection of best setup to 5th best setup
+- Added Rarity Filter to Inventory for easier management
+- Added dropdown menu to navbar to reduce clutter
+- Shifted Import Inventory (Sheets) into navbar
+
+## Version 1.0.2
+- Fix crash when 2★ Cecily (Priest) is picked. Bug was due to an extra space in her element in database
+
+## Version 1.0.1
+- Initial Release of Web App
+- Inventory Management
+- Importing of Inventory from Sheets version
+- Single Unit Sub Optimization
+- Added stats of units for comparison of bulk vs damage
