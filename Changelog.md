@@ -2,7 +2,8 @@ This section covers the changes that have been made to the web app over the vari
 
 ## Version 2.3.0
 - Added traits of units to all table of results
-- Added Unit Exclusion, allowing exclusion of units, however, it may be slow on lower specs devices
+- Added Unit Exclusion, allowing exclusion of units, however, it may be slow on lower specs devices 
+(Decided to rush it as analytics revealed that majority of the users use single unit optimization instead of optimize team)
 - Added Toggle to Optimize all units by Super Element (Realized that OG Wiz > PJ Wiz, as it is an increase of about 145.3 super damage in return of 7 less damage on all skills)
 - Added Toggle to optimize all units by Super V2 Element (Not Released in Global Yet)
 - Fixed Bug where Fire subs will be used on Rem when Optimize Megumin based on Super is turned on
@@ -13,7 +14,7 @@ This section covers the changes that have been made to the web app over the vari
 - Added privacy policy
 
 ## Version 2.1.0
-- Added Optimize Team, allows optimization of team after selecting criteria to optimize by
+- Added Optimize Team, allows optimization of team by selecting main unit followed by criteria to optimize by
 - Renamed optimize team of ver 2.0.0 to optimize team (slow)
 - Added Import/Export Inventory system
 - Added Guide which links to this wiki
