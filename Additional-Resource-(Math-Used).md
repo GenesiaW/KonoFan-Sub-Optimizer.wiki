@@ -1,7 +1,7 @@
 This section will cover the formula used as well as the [assumptions](#assumptions)  and reasoning for the assumptions made. Calculations are done for all the possible combinations before ranking the combinations from highest damage to lowest damage.
 
 ## Damage Formula
-
+![Full Damage Equation](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/fde.PNG)
 
 The damage formula can be split into 3 parts:
 1. Damage dealt by unit 
@@ -13,19 +13,14 @@ This portion of the equation is used to determine the flat damage dealt by the u
 
 When a sub is changed, the only variables affected are Attack Stats and Trait Bonuses. 3.6 can be ignored as well, but it is kept to obtain a flat unmitigated damage that is precise yet inaccurate.
 
-Hence, the simplified damage formula is given by:
-$$\begin{align*}
-Attack\space Stats\times Trait\space Bonus \times 3.6
-\end{align*}$$
+Hence, the simplified damage formula is given by: 
+
+![Simplified Damage Equation](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/sde.PNG)
 
 #### Attack Stats
 Attack Stats can be calculated in the following manner:
-$$\begin{align*}
-P.Atk\space of\space Main +\space 0.3 \times P.Atk\space of\space Sub\space One + 0.3 \times P.Atk\space of \space Sub\space Two 
-\end{align*}$$
-$$\begin{align*}
-+\space Bonus\space Stats\space from\space Affinity + \space Bonus\space Stats\space from\space Trials
-\end{align*}$$
+
+![AS1](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/as1.PNG)
 
 If the sub units are of the same face as the main unit, use 0.4 instead of 0.3. If it is magical units calculation, replace P.Atk with M.Atk. This formula works for hp and def too. 
 
@@ -35,35 +30,25 @@ However for the case of the sub optimizer, Bonus stats from Trials/Affinity is n
 
 ####  Trait Bonuses
 Trait bonuses is obtained in this manner:
-$$\begin{align*}
-{\frac{100+Beneficial\space Traits\space Main +Beneficial\space Traits\space Sub\space One + Beneficial\space Traits\space Sub\space Two}{100}}
-\end{align*}$$
+![Trait Bonus](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/as2.PNG)
 
 The trait bonuses are obtained via the summation of the percentages, as per datamined formula.
 
 ### Enemy Damage Mitigation
-$$\begin{align*}
-Enemy\space Defense \times Defense\space Buff \times 1.8)
-\end{align*}$$
+![edm](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/edm1.PNG)
 
 Enemy damage mitigation is not required for sub optimization as it does not affect the order of most optimal setup.
 
-$$\begin{align*}
-Most\space Optimal\space Setup > 2nd\space Optimal\space Setup
-\end{align*}$$
+![edm](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/edm2.PNG)
 
 If we subtract 100 damage due to enemy defense etc
-$$\begin{align*}
-Most\space Optimal\space Setup-100 > 2nd\space Optimal\space Setup-100
-\end{align*}$$
+
+![edm](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/edm3.PNG)
 
 The results is still the same and the order does not change.
 
 ### Elemental Resistances Mitigation/Others
-$$\begin{align*}
-\times Element\space Bonus \times God\space Blow\space Resist 
-{\times Element\space Resist \times (1+Random\space number\space from\space -0.05\space to\space 0.05)}
-\end{align*}$$
+![erm](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/erm1.PNG)
 
 Element Bonus refers to enemy receiving extra damage from elements that they are weak too. 
 
@@ -97,15 +82,7 @@ Case 1: Same Trait Bonus
 | Setup 1 | 1.2         | 80    | +20                              | 100         | 
 | Setup 2 | 1.2         | 70    | +20                              | 90          |
 
-Damage of Setup 1 without Bonus Stats = 80 $\times$ 1.2 $\times$ 3.6 = 345.6
-Damage of Setup 2 without Bonus Stats = 70$\times$ 1.2 $\times$ 3.6 = 302.4
-
-Difference = 345.6 - 302.4 = 43.2
-
-Damage of Setup 1 with Bonus Stats = 100 $\times$ 1.2 $\times$ 3.6 =432
-Damage of Setup 2 with Bonus Stats = 90 $\times$ 1.2 $\times$ 3.6 =388.8
-
-Difference = 432 - 388.8 = 43.2
+![stb](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/stb1.PNG)
 
 As seen, bonus stats do not affect the order when trait bonus are the same and the difference between most optimal and 2nd most optimal setup is the same.
 
@@ -116,22 +93,13 @@ Case 2: Different Trait Bonus
 | Setup 1 | 1.2         | 80    | +20                              | 100         | 
 | Setup 2 | 1.1         | 80    | +20                              | 100          |
 
-Damage of Setup 1 without Bonus Stats = 80 $\times$ 1.2 $\times$ 3.6 = 345.6
-Damage of Setup 2 without Bonus Stats = 80 $\times$ 1.1 $\times$ 3.6 = 316.8
-
-Difference = 345.6 - 316.8 = 28.8
-
-Damage of Setup 1 with Bonus Stats = 100 $\times$ 1.2 $\times$ 3.6 = 432
-Damage of Setup 2 with Bonus Stats = 100 $\times$ 1.1 $\times$ 3.6 = 396
-
-Difference = 432 - 396 = 36
+![stb](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/stb2.PNG)
 
 As seen, the order of the most optimal setup and the 2nd most optimal setup is not affected. Furthermore, it widens the gap between most optimal and the 2nd most optimal setup. This effect is negligible when it comes to sorting based on damage as most optimal setup typically has the highest stats/trait bonuses. 
 
 ## Recovery Formula:
 The recovery formula can be simplified as follows:
-$$\begin{align*}
-{[M.Atk\space Stats \times 0.8 + 120] \times Recovery\space Trait \space Bonus \times Skill\space Multiplier}
-\end{align*}$$
+
+![fre](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/fre.PNG)
 
 Following the same logic as damage calculation, the skill multiplier is negligible when it comes to optimizing for most recovery.
