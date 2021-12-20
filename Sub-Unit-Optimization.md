@@ -44,6 +44,8 @@ It can be accessed via More > Optimize Team
 Note: 
 - The order of the units chosen should be from Main DPS to 2nd DPS ... to Healer. This ensures that the suggested sub units for the main dps will be the best.
 
+**Removed**
+```
 ## Optimize Team (Slow)
 This was the original Optimize Team feature, however, it is complicated and not very beginner-friendly. The difference between the version above and this is there is more control and input from the user. Users are able to select the subunits to be used. Whereas the previous method does it automatically.
 
@@ -57,3 +59,4 @@ Note:
 - This feature requires user to know the game well enough and whether if the subsequent member will be used as a sub unit for the first unit. Followed by ordering them in the correct sequence
 - This feature does not filter same unit from the unit selection
 - The new optimize team feature is way better, so Optimize Team (Slow) is not advisable to be used unless you know what you're doing
+```
