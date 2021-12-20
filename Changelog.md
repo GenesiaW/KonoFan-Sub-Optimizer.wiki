@@ -2,7 +2,7 @@ This section covers the changes that have been made to the web app over the vari
 
 ## Version 3.0.0
 - Added Team Builder
-- Added sort feature to single sub optimizer and team builder
+- Added sort feature to single sub optimizer, optimize team and team builder
 - Removed Optimize Team (slow)
 - Privacy Policy changes
 - Changed Google Analytics tracking to be on by default. Press decline on the banner or toggle it off in settings.
