@@ -12,9 +12,13 @@ Note: The web app is considered an upgrade compared to the original spreadsheet 
 2. [Sub Unit Optimization](../wiki/Sub-Unit-Optimization)
     - [Single Unit Sub Optimization](../wiki/Sub-Unit-Optimization#single-unit-sub-optimizer)
     - [Team Optimization](../wiki/Sub-Unit-Optimization#optimize-team)
-    - [Team Optimization (Slow)](../wiki/Sub-Unit-Optimization#optimize-team-slow)
+    - ~Team Optimization (Slow)~
 
-3. [Settings](../wiki/Settings)
+3. [Team Builder](../wiki/Team-Builder)
+    - Can be used for general team building
+    - Can be used for comparison between setups too
+
+4. [Settings](../wiki/Settings)
     - Optimize Megumin by Super
     - Optimize All Units by Super
       - Optimize By Super V2
