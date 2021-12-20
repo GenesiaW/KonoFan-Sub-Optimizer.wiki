@@ -1,5 +1,22 @@
 This section covers the changes that have been made to the web app over the various versions.
 
+## Version 3.0.0
+- Added Team Builder
+- Added sort feature to single sub optimizer and team builder
+- Removed Optimize Team (slow)
+- Privacy Policy changes
+- Changed Google Analytics tracking to be on by default. Press decline on the banner or toggle it off in settings.
+
+Note: This marks the final feature update for the sub optimizer. Future updates will only be bug fixes and unit update. Unless feedbacks/feature suggestions are made.
+
+## Version 2.3.2
+- Added "New Unit" Filter to inventory.
+- Added Contact to dropdown menu.
+- Added equations and formulas used to wiki
+- ~Disabled Google Analytics until the implementation of Google Analytics~
+- ~Added Consent Button for Google Analytics. By Default tracking is disabled~
+
+
 ## Version 2.3.0
 - Added traits of units to all table of results
 - Added Unit Exclusion, allowing exclusion of units, however, it may be slow on lower specs devices 
