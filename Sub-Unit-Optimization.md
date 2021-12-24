@@ -31,6 +31,14 @@ This feature allows the exclusion of units from single unit sub optimization.
 2. Select the units to be excluded
 3. The web app will perform calculations without the units selected.
 
+### Order Affected by Bonus Stats
+Newly added feature thanks to the help of [u/dtfinch](https://www.reddit.com/user/dtfinch/), providing examples of how bonus stats could affect the optimization order. This feature can be used to account for bonus stats from weapons, trials and affinities. 
+
+1. After choosing unit for single unit sub optimization, look at the Order Affected by Bonus Stats.
+2. If Order Affected by Bonus Stats is true, it means that the next setup will be better than current setup if the bonus stats stated in 2nd setup can be met.
+3. The Bonus stats required is the combined total of stats from Affinities, Trials and Weapons. (It will be Atk for Physical and Elemental Physical setup while M.ATk for Magical Setup and Recovery)
+
+
 ## Optimize Team
 This feature is the ultimate tool for lazy players. This feature is added after the implementation of the Optimize Team (Slow) feature. It provides the best sub unit combination based on the 5 selected main units and selected criteria to optimize. 
 It can be accessed via More > Optimize Team
