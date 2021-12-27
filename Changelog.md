@@ -1,6 +1,11 @@
 This section covers the changes that have been made to the web app over the various versions.
 
 ## Version 3.2.0
+- Added Filter Units By Name or Trait
+- For Collab Units, search by their same face sub unit name. Example: Search Megumin for Rem and search Aqua for Emilia
+- Added stats of all units found in Global version using the [datamine wiki](https://konofan-wiki.web.app/). They will be toggled when they are available in the game.
+
+## Version 3.2.0
 - Added "Order Affected by Bonus Stats check"
 - If Order Affected by Bonus Stats is true, the next setup will be better than the current setup if the bonus stats stated in the next setup can be met. 
 - The bonus stats required is the combined total from Trials, Affinities and Weapon. (Atk for Physical and Elemental Physical setup, while M.Atk for Magical and Recovery)
