@@ -1,6 +1,6 @@
 This section covers the changes that have been made to the web app over the various versions.
 
-## Version 3.2.0
+## Version 3.3.0
 - Added Filter Units By Name or Trait
 - For Collab Units, search by their same face sub unit name. Example: Search Megumin for Rem and search Aqua for Emilia
 - Added stats of all units found in Global version using the [datamine wiki](https://konofan-wiki.web.app/). They will be toggled when they are available in the game.
