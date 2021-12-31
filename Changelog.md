@@ -1,5 +1,9 @@
 This section covers the changes that have been made to the web app over the various versions.
 
+## Version 3.4.1
+- Toggle New Year Units to available
+- Fixed some minor typo
+
 ## Version 3.3.0
 - Added Filter Units By Name or Trait
 - For Collab Units, search by their same face sub unit name. Example: Search Megumin for Rem and search Aqua for Emilia
