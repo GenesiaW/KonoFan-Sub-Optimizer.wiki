@@ -1,5 +1,8 @@
 This section covers the changes that have been made to the web app over the various versions.
 
+## Version 3.4.2
+- Changed default behaviour of inventory when new units are added. (New Units are now set to "not owned")
+
 ## Version 3.4.1
 - Toggle New Year Units to available
 - Fixed some minor typo
