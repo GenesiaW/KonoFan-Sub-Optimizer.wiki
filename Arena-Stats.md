@@ -1,4 +1,8 @@
-Arena stats can be found here. For the current arena, the stats will be updated on Tuesdays and Thursdays. Previous stats can be found under the Past Arena Section
+Arena stats can be found here. For the current arena, the stats will be updated on Tuesdays and Thursdays.
+
+To participate in the Unofficial Discord Ranking, please ensure that you are in the [server](https://discord.com/invite/ascYu9e) and fill up this [form](https://forms.gle/9ps9J2Usbzw3tQaJA).  
+
+Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (13 Jan 22)
 ![Queen Golem 13 Jan](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
