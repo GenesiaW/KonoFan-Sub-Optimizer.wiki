@@ -18,4 +18,5 @@ Past Arena stats can be found under the Past Arena Section.
 [7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 10 Jan 22](../wiki/ranking/dcranking_10_Jan_22.png)
+![Discord Ranking 17 Jan 22](../wiki/ranking/dcranking_17_Jan_22.png)
+[Discord Ranking 10 Jan 22](../wiki/ranking/dcranking_10_Jan_22.png)
