@@ -5,7 +5,7 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (18 Jan 22)
-[Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
+![Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
 
 ## Past Arena
 
