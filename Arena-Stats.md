@@ -4,18 +4,22 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (13 Jan 22)
-![Queen Golem 13 Jan](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
+## Current Arena (18 Jan 22)
+[Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
 
 ## Past Arena
 
+### Hans
+
 ### Queen Golem
-![11 Jan 22](../wiki/arena_stats/queen_golem/queengolem_11_Jan_22.png)
+[Queen Golem 13 Jan](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
+
+[Queen Golem 11 Jan 22](../wiki/arena_stats/queen_golem/queengolem_11_Jan_22.png)
 
 ### Grand Lightning Wizard
-[9 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_9_Jan_22.png)
+[Grand Lightning Wizard 9 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_9_Jan_22.png)
 
-[7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
+[Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
 ![Discord Ranking 17 Jan 22](../wiki/ranking/dcranking_17_Jan_22.png)
