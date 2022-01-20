@@ -5,14 +5,15 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (18 Jan 22)
-![Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
+![Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
 
 ## Past Arena
 
 ### Hans
+![Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
 
 ### Queen Golem
-[Queen Golem 13 Jan](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
+[Queen Golem 13 Jan22 ](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
 
 [Queen Golem 11 Jan 22](../wiki/arena_stats/queen_golem/queengolem_11_Jan_22.png)
 
