@@ -5,9 +5,7 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (25 Jan 22)
-![Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
-
-<!--[Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/hans/waterbane_25_Jan_22.png) -->
+![Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
 
 ## Past Arena
 
@@ -15,9 +13,9 @@ Past Arena stats can be found under the Past Arena Section.
 
 
 ### Hans
-<!--[Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)-->
+[Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
 
-![Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
+[Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
 
 ### Queen Golem
 [Queen Golem 13 Jan 22](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
@@ -31,5 +29,7 @@ Past Arena stats can be found under the Past Arena Section.
 
 ## Unofficial Discord Ranking
 ![Discord Ranking 24 Jan 22](../wiki/ranking/dcranking_24_Jan_22.png)
+
 [Discord Ranking 17 Jan 22](../wiki/ranking/dcranking_17_Jan_22.png)
+
 [Discord Ranking 10 Jan 22](../wiki/ranking/dcranking_10_Jan_22.png)
