@@ -4,6 +4,9 @@ The features of the web app will be explained in detail in this wiki. The web ap
 
 Note: The web app is considered an upgrade compared to the original spreadsheet version as the spreadsheet version was hard to use on mobile and requires a google account. I can be contacted over at the unofficial discord channel with the handle DarkestSky. 
 
+## Guide to using Sub Optimizer
+1. [Guide](../wiki/Guide)
+
 ## Features
 1. [Inventory Management](../wiki/Inventory-Management)
     - Inventory is stored locally on the device's browser's localStorage
