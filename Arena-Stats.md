@@ -5,12 +5,17 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (27 Jan 22)
-![Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
+![Sylvia 1 Feb 22]
+(../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
 
 ## Past Arena
 
+### Sylvia
+
 ### Midlevel Water Bane
-![Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
+[Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
+
+[Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
 
 ### Hans
 [Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
