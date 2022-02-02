@@ -1,7 +1,7 @@
 This section will cover the formula used as well as the [assumptions](#assumptions)  and reasoning for the assumptions made. Calculations are done for all the possible combinations before ranking the combinations from highest damage to lowest damage.
 
 ## Damage Formula
-![Full Damage Equation](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/fde.PNG)
+![Full Damage Equation](../wiki/wikiimages/fde.PNG)
 
 The damage formula can be split into 3 parts:
 1. Damage dealt by unit 
@@ -15,12 +15,12 @@ When a sub is changed, the only variables affected are Attack Stats and Trait Bo
 
 Hence, the simplified damage formula is given by: 
 
-![Simplified Damage Equation](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/sde.PNG)
+![Simplified Damage Equation](../wiki/wikiimages/sde.PNG)
 
 #### Attack Stats
 Attack Stats can be calculated in the following manner:
 
-![AS1](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/as1.PNG)
+![AS1](../wiki/wikiimages/as1.PNG)
 
 If the sub units are of the same face as the main unit, use 0.4 instead of 0.3. If it is magical units calculation, replace P.Atk with M.Atk. This formula works for hp and def too. 
 
@@ -30,25 +30,25 @@ However for the case of the sub optimizer, Bonus stats from Trials/Affinity is n
 
 ####  Trait Bonuses
 Trait bonuses is obtained in this manner:
-![Trait Bonus](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/as2.PNG)
+![Trait Bonus](../wiki/wikiimages/as2.PNG)
 
 The trait bonuses are obtained via the summation of the percentages, as per datamined formula.
 
 ### Enemy Damage Mitigation
-![edm](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/edm1.PNG)
+![edm](../wiki/wikiimages/edm1.PNG)
 
 Enemy damage mitigation is not required for sub optimization as it does not affect the order of most optimal setup.
 
-![edm](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/edm2.PNG)
+![edm](../wiki/wikiimages/edm2.PNG)
 
 If we subtract 100 damage due to enemy defense etc
 
-![edm](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/edm3.PNG)
+![edm](../wiki/wikiimages/edm3.PNG)
 
 The results is still the same and the order does not change.
 
 ### Elemental Resistances Mitigation/Others
-![erm](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/erm1.PNG)
+![erm](../wiki/wikiimages/erm1.PNG)
 
 Element Bonus refers to enemy receiving extra damage from elements that they are weak to. 
 
@@ -82,7 +82,7 @@ Case 1: Same Trait Bonus with Different Stats
 | Setup 1 | 1.2         | 80    | +20                              | 100         | 
 | Setup 2 | 1.2         | 70    | +20                              | 90          |
 
-![stb](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/stb1.PNG)
+![stb](../wiki/wikiimages/stb1.PNG)
 
 As seen, bonus stats do not affect the order when trait bonus are the same and the difference between most optimal and 2nd most optimal setup is the same.
 
@@ -93,13 +93,13 @@ Case 2: Different Trait Bonus with Same Stats
 | Setup 1 | 1.2         | 80    | +20                              | 100         | 
 | Setup 2 | 1.1         | 80    | +20                              | 100          |
 
-![stb](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/stb2.PNG)
+![stb](../wiki/wikiimages/stb2.PNG)
 
 As seen, the order of the most optimal setup and the 2nd most optimal setup is not affected. Furthermore, it widens the gap between most optimal and the 2nd most optimal setup. This effect is negligible when it comes to sorting based on damage as most optimal setup typically has the highest stats/trait bonuses. 
 
 ## Recovery Formula:
 The recovery formula can be simplified as follows:
 
-![fre](https://github.com/GenesiaW/KonoFan-Sub-Optimizer/blob/main/wikiimages/fre.PNG)
+![fre](../wiki/wikiimages/fre.PNG)
 
 Following the same logic as damage calculation, the skill multiplier is negligible when it comes to optimizing for most recovery.
