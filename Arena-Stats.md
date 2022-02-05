@@ -5,7 +5,7 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (3 Feb 22)
-![Sylvia 3 Feb 22](../wiki/arena_stats/sylvia/sylvia_3_Feb_22.png)
+![Sylvia 3 Feb 22](../arena_stats/sylvia/sylvia_3_Feb_22.png)
 
 ## Past Arena
 
