@@ -4,7 +4,7 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (3 Feb 22)
+## Current Arena (8 Feb 22)
 ![Mega Giant Fire Toad 8 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_8_Feb_22.png)
 
 ## Past Arena
