@@ -4,13 +4,13 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (8 Feb 22)
-![Mega Giant Fire Toad 8 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_8_Feb_22.png)
+## Current Arena (10 Feb 22)
+![Mega Giant Fire Toad 10 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_10_Feb_22.png)
 
 ## Past Arena
 
 ### Mega Giant Fire Toad
-
+![Mega Giant Fire Toad 8 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_8_Feb_22.png)
 
 ### Sylvia
 [Sylvia 1 Feb 22](../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
