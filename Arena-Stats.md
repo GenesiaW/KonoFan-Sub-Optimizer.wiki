@@ -4,18 +4,23 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (10 Feb 22)
-![Mega Giant Fire Toad 10 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_10_Feb_22.png)
+## Current Arena (15 Feb 22)
+![Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
 
 ## Past Arena
 
 ### Mega Giant Fire Toad
-![Mega Giant Fire Toad 8 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_8_Feb_22.png)
+
+
+### Mega Giant Fire Toad
+[Mega Giant Fire Toad 10 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_10_Feb_22.png)
+
+[Mega Giant Fire Toad 8 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_8_Feb_22.png)
 
 ### Sylvia
-[Sylvia 1 Feb 22](../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
-
 [Sylvia 3 Feb 22](../wiki/arena_stats/sylvia/sylvia_3_Feb_22.png)
+
+[Sylvia 1 Feb 22](../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
 
 ### Midlevel Water Bane
 [Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
@@ -38,7 +43,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 7 Feb 22](../wiki/ranking/dcranking_7_Feb_22.png)
+[Discord Ranking 14 Feb 22](../wiki/ranking/dcranking_14_Feb_22.png)
+
+[Discord Ranking 7 Feb 22](../wiki/ranking/dcranking_7_Feb_22.png)
 
 [Discord Ranking 31 Jan 22](../wiki/ranking/dcranking_31_Jan_22.png)
 
