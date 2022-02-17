@@ -4,13 +4,13 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (15 Feb 22)
-![Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
+## Current Arena (18 Feb 22)
+![Deadly Wind Bunny 18 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_18_Feb_22.png)
 
 ## Past Arena
 
 ### Deadly Wind Bunny
-
+![Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
 
 ### Mega Giant Fire Toad
 [Mega Giant Fire Toad 10 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_10_Feb_22.png)
