@@ -1,4 +1,4 @@
-This section will contain the instructions required to change the sub optimizer to contain units from japanense server.
+This section will contain the instructions required to change the sub optimizer to contain units from Japan server.
 
 The data of the units are accurate as of 21 January 2022
 
@@ -16,4 +16,5 @@ Steps:
 6. Copy all the content from step 5
 7. Double click on [{"uid"...}] for the value of the key "konofan-optimizer.inv"
 8. Replace the value with the content from Step 6
+9. Refresh the page and you should be able to access the Japan server units now
 
