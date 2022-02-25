@@ -4,12 +4,14 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (22 Feb 22)
-![Earth Specter 22 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_22_Feb_22.png)
+## Current Arena (25 Feb 22)
+![Earth Specter 25 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_25_Feb_22.png)
 
 ## Past Arena
 
 ### Earth Specter
+![Earth Specter 22 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_22_Feb_22.png)
+
 
 ### Deadly Wind Bunny
 [Deadly Wind Bunny 18 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_18_Feb_22.png)
