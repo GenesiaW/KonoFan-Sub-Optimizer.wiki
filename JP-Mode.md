@@ -1,6 +1,6 @@
 This section will contain the instructions required to change the sub optimizer to contain units from Japan server.
 
-The data of the units are accurate as of 21 January 2022
+The data of the units are accurate as of 25 February 2022
 
 Note:
 
