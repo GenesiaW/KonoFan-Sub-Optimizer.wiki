@@ -9568,5 +9568,5 @@
 		"available": true,
 		"owned": true,
 		"new": false
-	},
+	}
 ]
