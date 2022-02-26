@@ -495,7 +495,7 @@
 	{
 		"uid": 1004142,
 		"display_name": "［伝説の冒険者］カズマ",
-		"display_trait": "Physical+ (6%)",
+		"display_trait": "Physical+ (9%)",
 		"rarity": 4,
 		"class": "Kazuma",
 		"element": "Lightning",
@@ -514,7 +514,7 @@
 		"lightning_boost": 0.0,
 		"light_boost": 0.0,
 		"dark_boost": 0.0,
-		"phy_boost": 0.06,
+		"phy_boost": 0.09,
 		"mag_boost": 0.0,
 		"rec_boost": 0.0,
 		"available": true,
