@@ -4,13 +4,21 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (25 Feb 22)
-![Earth Specter 25 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_25_Feb_22.png)
+## Current Arena (Hans 1 Mar 22)
+
+Note: There will not be any new arena stats update for the next 7 weeks. They will resume on the week of 18 Apr.
 
 ## Past Arena
 
+### Hans
+![Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
+
+![Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
+
 ### Earth Specter
-![Earth Specter 22 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_22_Feb_22.png)
+[Earth Specter 25 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_25_Feb_22.png)
+
+[Earth Specter 22 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_22_Feb_22.png)
 
 
 ### Deadly Wind Bunny
@@ -34,11 +42,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
 
-### Hans
-[Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
-
-[Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
-
 ### Queen Golem
 [Queen Golem 13 Jan 22](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
 
@@ -50,16 +53,18 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 21 Feb 22](../wiki/ranking/dcranking_21_Feb_22.png)
+![Discord Ranking 28 Feb 22 (Earth Specter)](../wiki/ranking/dcranking_28_Feb_22.png)
 
-[Discord Ranking 14 Feb 22](../wiki/ranking/dcranking_14_Feb_22.png)
+[Discord Ranking 21 Feb 22 (Deadly Wind Bunny)](../wiki/ranking/dcranking_21_Feb_22.png)
 
-[Discord Ranking 7 Feb 22](../wiki/ranking/dcranking_7_Feb_22.png)
+[Discord Ranking 14 Feb 22 (Mega Giant Fire Toad)](../wiki/ranking/dcranking_14_Feb_22.png)
 
-[Discord Ranking 31 Jan 22](../wiki/ranking/dcranking_31_Jan_22.png)
+[Discord Ranking 7 Feb 22 (Sylvia)](../wiki/ranking/dcranking_7_Feb_22.png)
 
-[Discord Ranking 24 Jan 22](../wiki/ranking/dcranking_24_Jan_22.png)
+[Discord Ranking 31 Jan 22 (Midlevel Water Bane)](../wiki/ranking/dcranking_31_Jan_22.png)
 
-[Discord Ranking 17 Jan 22](../wiki/ranking/dcranking_17_Jan_22.png)
+[Discord Ranking 24 Jan 22 (Hans)](../wiki/ranking/dcranking_24_Jan_22.png)
 
-[Discord Ranking 10 Jan 22](../wiki/ranking/dcranking_10_Jan_22.png)
+[Discord Ranking 17 Jan 22 (Queen Golem)](../wiki/ranking/dcranking_17_Jan_22.png)
+
+[Discord Ranking 10 Jan 22 (Lightning Wizard)](../wiki/ranking/dcranking_10_Jan_22.png)
