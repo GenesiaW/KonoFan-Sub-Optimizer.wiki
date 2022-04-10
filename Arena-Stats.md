@@ -16,7 +16,7 @@ Past Arena stats can be found under the Past Arena Section.
 ![Deadly Wind Bunny 18 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_18_Feb_22.png)
 
 
-![Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
+[Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
 
 ### Queen Golem
 [Queen Golem 31 Mar 22](../wiki/arena_stats/queen_golem/queengolem_31_Mar_22.png)
