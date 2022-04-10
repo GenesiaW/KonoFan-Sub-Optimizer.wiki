@@ -4,28 +4,57 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (Hans 1 Mar 22)
+## Current Arena (Wind Bunny 4 Apr 22)
+![Deadly Wind Bunny 7 Apr 22](../wiki/arena_stats/wind_bunny/wind_bunny_7_Apr_22.png)
 
-Note: There will not be any new arena stats update for the next 7 weeks. They will resume on the week of 18 Apr.
+
+![Deadly Wind Bunny 5 Apr 22](../wiki/arena_stats/wind_bunny/wind_bunny_5_Apr_22.png)
 
 ## Past Arena
 
-### Hans
-![Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
+### Deadly Wind Bunny
+![Deadly Wind Bunny 18 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_18_Feb_22.png)
 
-![Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
+
+![Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
+
+### Queen Golem
+[Queen Golem 31 Mar 22](../wiki/arena_stats/queen_golem/queengolem_31_Mar_22.png)
+
+[Queen Golem 29 Mar 22](../wiki/arena_stats/queen_golem/queengolem_29_Mar_22.png)
+
+[Queen Golem 13 Jan 22](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
+
+[Queen Golem 11 Jan 22](../wiki/arena_stats/queen_golem/queengolem_11_Jan_22.png)
+
+### Water Alligator
+[Lightning Golem 24 Mar 22](../wiki/arena_stats/alligator/alligator_24_Mar_22.png)
+
+[Lightning Golem 22 Mar 22](../wiki/arena_stats/alligator/alligator_22_Mar_22.png)
+
+### Lightning Golem
+[Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
+
+[Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
+
+### Light Wyvern
+[Light Wyvern 10 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_10_Mar_22.png)
+
+[Light Wyvern 8 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_8_Mar_22.png)
+
+### Hans
+[Hans 3 Mar 22](../wiki/arena_stats/hans/hans_3_Jan_22.png)
+
+[Hans 1 Mar 22](../wiki/arena_stats/hans/hans_1_Jan_22.png)
+
+[Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
+
+[Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
 
 ### Earth Specter
 [Earth Specter 25 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_25_Feb_22.png)
 
 [Earth Specter 22 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_22_Feb_22.png)
-
-
-### Deadly Wind Bunny
-[Deadly Wind Bunny 18 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_18_Feb_22.png)
-
-
-[Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
 
 ### Mega Giant Fire Toad
 [Mega Giant Fire Toad 10 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_10_Feb_22.png)
@@ -42,18 +71,21 @@ Note: There will not be any new arena stats update for the next 7 weeks. They wi
 
 [Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
 
-### Queen Golem
-[Queen Golem 13 Jan 22](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
-
-[Queen Golem 11 Jan 22](../wiki/arena_stats/queen_golem/queengolem_11_Jan_22.png)
-
 ### Grand Lightning Wizard
 [Grand Lightning Wizard 9 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_9_Jan_22.png)
 
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 28 Feb 22 (Earth Specter)](../wiki/ranking/dcranking_28_Feb_22.png)
+[Discord Ranking 28 Mar 22 (Water Alligator)](../wiki/ranking/dcranking_28_Mar_22.png)
+
+[Discord Ranking 21 Mar 22 (Lightning Golem)](../wiki/ranking/dcranking_21_Mar_22.png)
+
+[Discord Ranking 14 Mar 22 (Light Wyvern)](../wiki/ranking/dcranking_14_Mar_22.png)
+
+[Discord Ranking 7 Mar 22 (Hans)](../wiki/ranking/dcranking_7_Mar_22.png)
+
+[Discord Ranking 28 Feb 22 (Earth Specter)](../wiki/ranking/dcranking_28_Feb_22.png)
 
 [Discord Ranking 21 Feb 22 (Deadly Wind Bunny)](../wiki/ranking/dcranking_21_Feb_22.png)
 
