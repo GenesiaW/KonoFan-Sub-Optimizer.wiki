@@ -77,6 +77,8 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
+![Discord Ranking 11 Apr 22 (Deadly Wind Bunny)](../wiki/ranking/dcranking_11_Apr_22.png)
+
 [Discord Ranking 28 Mar 22 (Water Alligator)](../wiki/ranking/dcranking_28_Mar_22.png)
 
 [Discord Ranking 21 Mar 22 (Lightning Golem)](../wiki/ranking/dcranking_21_Mar_22.png)
