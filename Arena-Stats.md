@@ -43,9 +43,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Light Wyvern 8 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_8_Mar_22.png)
 
 ### Hans
-[Hans 3 Mar 22](../wiki/arena_stats/hans/hans_3_Jan_22.png)
+[Hans 3 Mar 22](../wiki/arena_stats/hans/hans_3_Mar_22.png)
 
-[Hans 1 Mar 22](../wiki/arena_stats/hans/hans_1_Jan_22.png)
+[Hans 1 Mar 22](../wiki/arena_stats/hans/hans_1_Mar_22.png)
 
 [Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
 
