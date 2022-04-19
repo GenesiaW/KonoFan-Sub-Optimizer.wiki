@@ -4,14 +4,20 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (Orc 11 Apr 22)
-![Orc 14 Apr 22](../wiki/arena_stats/orc/orc_14_Apr_22.png)
-
-![Orc 12 Apr 22](../wiki/arena_stats/orc/orc_12_Apr_22.png)
+## Current Arena (Sylvia 18 Apr 22)
+![Sylvia 19 Apr 22](../wiki/arena_stats/sylvia/sylvia_19_Apr_22.png)
 
 ## Past Arena
 
+### Sylvia
+![Sylvia 3 Feb 22](../wiki/arena_stats/sylvia/sylvia_3_Feb_22.png)
+
+[Sylvia 1 Feb 22](../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
+
 ### Orc Warriorness
+[Orc 14 Apr 22](../wiki/arena_stats/orc/orc_14_Apr_22.png)
+
+[Orc 12 Apr 22](../wiki/arena_stats/orc/orc_12_Apr_22.png)
 
 ### Deadly Wind Bunny
 [Deadly Wind Bunny 7 Apr 22](../wiki/arena_stats/wind_bunny/wind_bunny_7_Apr_22.png)
@@ -65,11 +71,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Mega Giant Fire Toad 8 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_8_Feb_22.png)
 
-### Sylvia
-[Sylvia 3 Feb 22](../wiki/arena_stats/sylvia/sylvia_3_Feb_22.png)
-
-[Sylvia 1 Feb 22](../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
-
 ### Midlevel Water Bane
 [Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
 
@@ -81,7 +82,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 11 Apr 22 (Deadly Wind Bunny)](../wiki/ranking/dcranking_11_Apr_22.png)
+![Discord Ranking 18 Apr 22 (Orc Warriorness)](../wiki/ranking/dcranking_18_Apr_22.png)
+
+[Discord Ranking 11 Apr 22 (Deadly Wind Bunny)](../wiki/ranking/dcranking_11_Apr_22.png)
 
 [Discord Ranking 28 Mar 22 (Water Alligator)](../wiki/ranking/dcranking_28_Mar_22.png)
 
