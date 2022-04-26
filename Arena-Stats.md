@@ -4,15 +4,20 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (Sylvia 18 Apr 22)
-![Sylvia 21 Apr 22](../wiki/arena_stats/sylvia/sylvia_21_Apr_22.png)
-
-![Sylvia 19 Apr 22](../wiki/arena_stats/sylvia/sylvia_19_Apr_22.png)
+## Current Arena (Elite Dark Goblin 25 Apr 22)
+![Dark Goblin 26 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_26_Apr_22.png)
 
 ## Past Arena
 
+### Elite Dark Goblin
+
+
 ### Sylvia
-![Sylvia 3 Feb 22](../wiki/arena_stats/sylvia/sylvia_3_Feb_22.png)
+[Sylvia 21 Apr 22](../wiki/arena_stats/sylvia/sylvia_21_Apr_22.png)
+
+[Sylvia 19 Apr 22](../wiki/arena_stats/sylvia/sylvia_19_Apr_22.png)
+
+[Sylvia 3 Feb 22](../wiki/arena_stats/sylvia/sylvia_3_Feb_22.png)
 
 [Sylvia 1 Feb 22](../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
 
@@ -84,7 +89,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 18 Apr 22 (Orc Warriorness)](../wiki/ranking/dcranking_18_Apr_22.png)
+![Discord Ranking 25 Apr 22 (Sylvia)](../wiki/ranking/dcranking_25_Apr_22.png)
+
+[Discord Ranking 18 Apr 22 (Orc Warriorness)](../wiki/ranking/dcranking_18_Apr_22.png)
 
 [Discord Ranking 11 Apr 22 (Deadly Wind Bunny)](../wiki/ranking/dcranking_11_Apr_22.png)
 
