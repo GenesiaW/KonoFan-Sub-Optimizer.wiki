@@ -5,6 +5,8 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (Elite Dark Goblin 25 Apr 22)
+![Dark Goblin 28 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_28_Apr_22.png)
+
 ![Dark Goblin 26 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_26_Apr_22.png)
 
 ## Past Arena
