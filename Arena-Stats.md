@@ -4,15 +4,20 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (Elite Dark Goblin 25 Apr 22)
-![Dark Goblin 28 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_28_Apr_22.png)
+## Current Arena (Light Wyvern 2 May 22)
 
-![Dark Goblin 26 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_26_Apr_22.png)
 
 ## Past Arena
 
-### Elite Dark Goblin
+### Light Wyvern
+![Light Wyvern 10 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_10_Mar_22.png)
 
+[Light Wyvern 8 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_8_Mar_22.png)
+
+### Elite Dark Goblin
+[Dark Goblin 28 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_28_Apr_22.png)
+
+[Dark Goblin 26 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_26_Apr_22.png)
 
 ### Sylvia
 [Sylvia 21 Apr 22](../wiki/arena_stats/sylvia/sylvia_21_Apr_22.png)
@@ -56,11 +61,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
 
-### Light Wyvern
-[Light Wyvern 10 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_10_Mar_22.png)
-
-[Light Wyvern 8 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_8_Mar_22.png)
-
 ### Hans
 [Hans 3 Mar 22](../wiki/arena_stats/hans/hans_3_Mar_22.png)
 
@@ -91,7 +91,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 25 Apr 22 (Sylvia)](../wiki/ranking/dcranking_25_Apr_22.png)
+![Discord Ranking 2 May 22 (Elite Dark Golem)](../wiki/ranking/dcranking_2_May_22.png)
+
+[Discord Ranking 25 Apr 22 (Sylvia)](../wiki/ranking/dcranking_25_Apr_22.png)
 
 [Discord Ranking 18 Apr 22 (Orc Warriorness)](../wiki/ranking/dcranking_18_Apr_22.png)
 
