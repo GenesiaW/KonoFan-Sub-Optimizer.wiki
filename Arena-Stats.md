@@ -5,12 +5,14 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (Light Wyvern 2 May 22)
+![Light Wyvern 5 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_5_May_22.png)
 
+![Light Wyvern 3 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_3_May_22.png)
 
 ## Past Arena
 
 ### Light Wyvern
-![Light Wyvern 10 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_10_Mar_22.png)
+[Light Wyvern 10 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_10_Mar_22.png)
 
 [Light Wyvern 8 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_8_Mar_22.png)
 
