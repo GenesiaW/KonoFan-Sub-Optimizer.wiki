@@ -4,14 +4,25 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (Light Wyvern 2 May 22)
-![Light Wyvern 5 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_5_May_22.png)
+## Current Arena (Queen Golem 9 May 22)
 
-![Light Wyvern 3 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_3_May_22.png)
 
 ## Past Arena
 
+### Queen Golem
+![Queen Golem 31 Mar 22](../wiki/arena_stats/queen_golem/queengolem_31_Mar_22.png)
+
+[Queen Golem 29 Mar 22](../wiki/arena_stats/queen_golem/queengolem_29_Mar_22.png)
+
+[Queen Golem 13 Jan 22](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
+
+[Queen Golem 11 Jan 22](../wiki/arena_stats/queen_golem/queengolem_11_Jan_22.png)
+
 ### Light Wyvern
+[Light Wyvern 5 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_5_May_22.png)
+
+[Light Wyvern 3 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_3_May_22.png)
+
 [Light Wyvern 10 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_10_Mar_22.png)
 
 [Light Wyvern 8 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_8_Mar_22.png)
@@ -43,15 +54,6 @@ Past Arena stats can be found under the Past Arena Section.
 [Deadly Wind Bunny 18 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_18_Feb_22.png)
 
 [Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
-
-### Queen Golem
-[Queen Golem 31 Mar 22](../wiki/arena_stats/queen_golem/queengolem_31_Mar_22.png)
-
-[Queen Golem 29 Mar 22](../wiki/arena_stats/queen_golem/queengolem_29_Mar_22.png)
-
-[Queen Golem 13 Jan 22](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
-
-[Queen Golem 11 Jan 22](../wiki/arena_stats/queen_golem/queengolem_11_Jan_22.png)
 
 ### Water Alligator
 [Lightning Golem 24 Mar 22](../wiki/arena_stats/alligator/alligator_24_Mar_22.png)
@@ -93,7 +95,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 2 May 22 (Elite Dark Golem)](../wiki/ranking/dcranking_2_May_22.png)
+![Discord Ranking 9 May 22 (Light Wyvern)](../wiki/ranking/dcranking_9_May_22.png)
+
+[Discord Ranking 2 May 22 (Elite Dark Golem)](../wiki/ranking/dcranking_2_May_22.png)
 
 [Discord Ranking 25 Apr 22 (Sylvia)](../wiki/ranking/dcranking_25_Apr_22.png)
 
