@@ -99,7 +99,7 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-[Discord Ranking 16 May 22 (Queen Golem)](../wiki/ranking/dcranking_16_May_22.png)
+![Discord Ranking 16 May 22 (Queen Golem)](../wiki/ranking/dcranking_16_May_22.png)
 
 [Discord Ranking 9 May 22 (Light Wyvern)](../wiki/ranking/dcranking_9_May_22.png)
 
