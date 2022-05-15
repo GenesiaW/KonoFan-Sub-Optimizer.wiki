@@ -4,13 +4,22 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (Queen Golem 9 May 22)
-![Queen Golem 10 May 22](../wiki/arena_stats/queen_golem/queengolem_10_May_22.png)
+## Current Arena (Midlevel Water Bane 16 May 22)
+
 
 ## Past Arena
 
+### Midlevel Water Bane
+![Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
+
+![Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
+
 ### Queen Golem
-![Queen Golem 31 Mar 22](../wiki/arena_stats/queen_golem/queengolem_31_Mar_22.png)
+[Queen Golem 14 May 22](../wiki/arena_stats/queen_golem/queengolem_14_May_22.png)
+
+[Queen Golem 10 May 22](../wiki/arena_stats/queen_golem/queengolem_10_May_22.png)
+
+[Queen Golem 31 Mar 22](../wiki/arena_stats/queen_golem/queengolem_31_Mar_22.png)
 
 [Queen Golem 29 Mar 22](../wiki/arena_stats/queen_golem/queengolem_29_Mar_22.png)
 
@@ -84,18 +93,15 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Mega Giant Fire Toad 8 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_8_Feb_22.png)
 
-### Midlevel Water Bane
-[Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
-
-[Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
-
 ### Grand Lightning Wizard
 [Grand Lightning Wizard 9 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_9_Jan_22.png)
 
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 9 May 22 (Light Wyvern)](../wiki/ranking/dcranking_9_May_22.png)
+[Discord Ranking 16 May 22 (Queen Golem)](../wiki/ranking/dcranking_16_May_22.png)
+
+[Discord Ranking 9 May 22 (Light Wyvern)](../wiki/ranking/dcranking_9_May_22.png)
 
 [Discord Ranking 2 May 22 (Elite Dark Golem)](../wiki/ranking/dcranking_2_May_22.png)
 
