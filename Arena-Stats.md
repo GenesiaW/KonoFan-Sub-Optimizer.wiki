@@ -5,14 +5,16 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (Midlevel Water Bane 16 May 22)
+![Midlevel Water Bane 20 May 22](../wiki/arena_stats/waterbane/waterbane_20_May_22.png)
 
+![Midlevel Water Bane 17 May 22](../wiki/arena_stats/waterbane/waterbane_17_May_22.png)
 
 ## Past Arena
 
 ### Midlevel Water Bane
-![Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
+[Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
 
-![Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
+[Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
 
 ### Queen Golem
 [Queen Golem 14 May 22](../wiki/arena_stats/queen_golem/queengolem_14_May_22.png)
