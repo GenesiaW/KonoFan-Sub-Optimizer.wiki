@@ -5,7 +5,7 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (Lightning Golem 23 May 22)
-![Lightning Golem 24 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_24_Mar_22.png)
+![Lightning Golem 24 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_24_May_22.png)
 
 ## Past Arena
 
