@@ -4,14 +4,21 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (Midlevel Water Bane 16 May 22)
-![Midlevel Water Bane 20 May 22](../wiki/arena_stats/waterbane/waterbane_20_May_22.png)
-
-![Midlevel Water Bane 17 May 22](../wiki/arena_stats/waterbane/waterbane_17_May_22.png)
+## Current Arena (Lightning Golem 23 May 22)
+![Lightning Golem 24 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_24_Mar_22.png)
 
 ## Past Arena
 
+### Lightning Golem
+![Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
+
+[Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
+
 ### Midlevel Water Bane
+[Midlevel Water Bane 20 May 22](../wiki/arena_stats/waterbane/waterbane_20_May_22.png)
+
+[Midlevel Water Bane 17 May 22](../wiki/arena_stats/waterbane/waterbane_17_May_22.png)
+
 [Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
 
 [Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
@@ -71,11 +78,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Lightning Golem 22 Mar 22](../wiki/arena_stats/alligator/alligator_22_Mar_22.png)
 
-### Lightning Golem
-[Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
-
-[Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
-
 ### Hans
 [Hans 3 Mar 22](../wiki/arena_stats/hans/hans_3_Mar_22.png)
 
@@ -101,7 +103,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 16 May 22 (Queen Golem)](../wiki/ranking/dcranking_16_May_22.png)
+![Discord Ranking 23 May 22 (Midlevel Water Bane)](../wiki/ranking/dcranking_23_May_22.png)
+
+[Discord Ranking 16 May 22 (Queen Golem)](../wiki/ranking/dcranking_16_May_22.png)
 
 [Discord Ranking 9 May 22 (Light Wyvern)](../wiki/ranking/dcranking_9_May_22.png)
 
