@@ -4,12 +4,18 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (Orc Warriorness 30 May 22)
-![Orc 31 May 22](../wiki/arena_stats/orc/orc_31_May_22.png)
+## Current Arena (Winter Shogun 6 Jun 22)
+![Winter Shogun] (../wiki/arena_stats/winter_shogun/winter_shogun_7_Jun_22.png)
 
 ## Past Arena
 
+### Winter Shogun
+
 ### Orc Warriorness
+[Orc 3 Jun 22](../wiki/arena_stats/orc/orc_3_Jun_22.png)
+
+[Orc 31 May 22](../wiki/arena_stats/orc/orc_31_May_22.png)
+
 [Orc 14 Apr 22](../wiki/arena_stats/orc/orc_14_Apr_22.png)
 
 [Orc 12 Apr 22](../wiki/arena_stats/orc/orc_12_Apr_22.png)
@@ -107,7 +113,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 30 May 22 (Lightning Golem)](../wiki/ranking/dcranking_30_May_22.png)
+[Discord Ranking 6 Jun 22 (Orc Warriorness)](../wiki/ranking/dcranking_6_Jun_22.png)
+
+[Discord Ranking 30 May 22 (Lightning Golem)](../wiki/ranking/dcranking_30_May_22.png)
 
 [Discord Ranking 23 May 22 (Midlevel Water Bane)](../wiki/ranking/dcranking_23_May_22.png)
 
