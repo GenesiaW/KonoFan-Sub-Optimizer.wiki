@@ -5,7 +5,7 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena (Winter Shogun 6 Jun 22)
-![Winter Shogun] (../wiki/arena_stats/winter_shogun/winter_shogun_7_Jun_22.png)
+![Winter Shogun](../wiki/arena_stats/winter_shogun/winter_shogun_7_Jun_22.png)
 
 ## Past Arena
 
