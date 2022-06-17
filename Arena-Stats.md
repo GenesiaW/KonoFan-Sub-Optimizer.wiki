@@ -4,12 +4,22 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (Winter Shogun 6 Jun 22)
-![Winter Shogun](../wiki/arena_stats/winter_shogun/winter_shogun_7_Jun_22.png)
+## Current Arena (Light Wyvern 13 Jun 22)
+![Light Wyvern 17 Jun 22](../wiki/arena_stats/light_wyvern/light_wyvern_17_Jun_22.png)
 
 ## Past Arena
 
+### Light Wyvern
+[Light Wyvern 5 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_5_May_22.png)
+
+[Light Wyvern 3 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_3_May_22.png)
+
+[Light Wyvern 10 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_10_Mar_22.png)
+
+[Light Wyvern 8 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_8_Mar_22.png)
+
 ### Winter Shogun
+[Winter Shogun](../wiki/arena_stats/winter_shogun/winter_shogun_7_Jun_22.png)
 
 ### Orc Warriorness
 [Orc 3 Jun 22](../wiki/arena_stats/orc/orc_3_Jun_22.png)
@@ -51,15 +61,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Queen Golem 11 Jan 22](../wiki/arena_stats/queen_golem/queengolem_11_Jan_22.png)
 
-### Light Wyvern
-[Light Wyvern 5 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_5_May_22.png)
-
-[Light Wyvern 3 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_3_May_22.png)
-
-[Light Wyvern 10 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_10_Mar_22.png)
-
-[Light Wyvern 8 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_8_Mar_22.png)
-
 ### Elite Dark Goblin
 [Dark Goblin 28 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_28_Apr_22.png)
 
@@ -84,9 +85,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
 
 ### Water Alligator
-[Lightning Golem 24 Mar 22](../wiki/arena_stats/alligator/alligator_24_Mar_22.png)
+[Water Alligator 24 Mar 22](../wiki/arena_stats/alligator/alligator_24_Mar_22.png)
 
-[Lightning Golem 22 Mar 22](../wiki/arena_stats/alligator/alligator_22_Mar_22.png)
+[Water Alligator 22 Mar 22](../wiki/arena_stats/alligator/alligator_22_Mar_22.png)
 
 ### Hans
 [Hans 3 Mar 22](../wiki/arena_stats/hans/hans_3_Mar_22.png)
@@ -113,7 +114,7 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-[Discord Ranking 6 Jun 22 (Orc Warriorness)](../wiki/ranking/dcranking_6_Jun_22.png)
+![Discord Ranking 6 Jun 22 (Orc Warriorness)](../wiki/ranking/dcranking_6_Jun_22.png)
 
 [Discord Ranking 30 May 22 (Lightning Golem)](../wiki/ranking/dcranking_30_May_22.png)
 
