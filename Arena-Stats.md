@@ -4,12 +4,37 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena (Light Wyvern 13 Jun 22)
-![Light Wyvern 17 Jun 22](../wiki/arena_stats/light_wyvern/light_wyvern_17_Jun_22.png)
+## Current Arena Muskmelon (18 Jun 22)
 
 ## Past Arena
+### Muskmelon
+![Muskmelon 28 Jun 22](../wiki/arena_stats/muskmelon/muskmelon_28_Jun_22.png)
+
+### Hans
+[Hans 12 Jul 22](../wiki/arena_stats/hans/hans_12_Jul_22.png)
+
+[Hans 3 Mar 22](../wiki/arena_stats/hans/hans_3_Mar_22.png)
+
+[Hans 1 Mar 22](../wiki/arena_stats/hans/hans_1_Mar_22.png)
+
+[Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
+
+[Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
+
+### Lightning Golem
+[Lightning Golem 6 Jul 22](../wiki/arena_stats/lightning_golem/lightning_golem_6_Jul_22.png)
+
+[Lightning Golem 27 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_27_May_22.png)
+
+[Lightning Golem 24 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_24_May_22.png)
+
+[Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
+
+[Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
 
 ### Light Wyvern
+[Light Wyvern 17 Jun 22](../wiki/arena_stats/light_wyvern/light_wyvern_17_Jun_22.png)
+
 [Light Wyvern 5 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_5_May_22.png)
 
 [Light Wyvern 3 May 22](../wiki/arena_stats/light_wyvern/light_wyvern_3_May_22.png)
@@ -30,14 +55,7 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Orc 12 Apr 22](../wiki/arena_stats/orc/orc_12_Apr_22.png)
 
-### Lightning Golem
-[Lightning Golem 27 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_27_May_22.png)
 
-[Lightning Golem 24 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_24_May_22.png)
-
-[Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
-
-[Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
 
 ### Midlevel Water Bane
 [Midlevel Water Bane 20 May 22](../wiki/arena_stats/waterbane/waterbane_20_May_22.png)
@@ -89,15 +107,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Water Alligator 22 Mar 22](../wiki/arena_stats/alligator/alligator_22_Mar_22.png)
 
-### Hans
-[Hans 3 Mar 22](../wiki/arena_stats/hans/hans_3_Mar_22.png)
-
-[Hans 1 Mar 22](../wiki/arena_stats/hans/hans_1_Mar_22.png)
-
-[Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
-
-[Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
-
 ### Earth Specter
 [Earth Specter 25 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_25_Feb_22.png)
 
@@ -114,7 +123,17 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 6 Jun 22 (Orc Warriorness)](../wiki/ranking/dcranking_6_Jun_22.png)
+![Discord Ranking 17 Jul 22 (Hans)](../wiki/ranking/dcranking_17_Jul_22.png)
+
+[Discord Ranking 10 Jul 22 (Lightning Golem)](../wiki/ranking/dcranking_10_Jul_22.png)
+
+[Discord Ranking 3 Jul 22 (Muskmelon)](../wiki/ranking/dcranking_3_Jul_22.png)
+
+[Discord Ranking 27 Jun 22 (Elite Dark Golem)](../wiki/ranking/dcranking_27_Jun_22.png)
+
+[Discord Ranking 20 Jun 22 (Light Wyvern)](../wiki/ranking/dcranking_20_Jun_22.png)
+
+[Discord Ranking 6 Jun 22 (Orc Warriorness)](../wiki/ranking/dcranking_6_Jun_22.png)
 
 [Discord Ranking 30 May 22 (Lightning Golem)](../wiki/ranking/dcranking_30_May_22.png)
 
