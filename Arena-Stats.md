@@ -4,11 +4,35 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena Muskmelon (18 Jun 22)
+## Current Arena Sylvia (8 Aug 22)
+![Sylvia 10 Aug 22](../wiki/arena_stats/sylvia/sylvia_10_Aug_22.png)
 
 ## Past Arena
+### Sylvia
+[Sylvia 21 Apr 22](../wiki/arena_stats/sylvia/sylvia_21_Apr_22.png)
+
+[Sylvia 19 Apr 22](../wiki/arena_stats/sylvia/sylvia_19_Apr_22.png)
+
+[Sylvia 3 Feb 22](../wiki/arena_stats/sylvia/sylvia_3_Feb_22.png)
+
+[Sylvia 1 Feb 22](../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
+
+### Earth Specter
+[Earth Specter 2 Aug 22](../wiki/arena_stats/earth_specter/earth_specter_2_Aug_22.png)
+
+[Earth Specter 25 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_25_Feb_22.png)
+
+[Earth Specter 22 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_22_Feb_22.png)
+
+### Winter Shogun
+[Winter Shogun](../wiki/arena_stats/winter_shogun/winter_shogun_26_Jul_22.png)
+
+[Winter Shogun](../wiki/arena_stats/winter_shogun/winter_shogun_7_Jun_22.png)
+
 ### Muskmelon
-![Muskmelon 28 Jun 22](../wiki/arena_stats/muskmelon/muskmelon_28_Jun_22.png)
+[Muskmelon 19 Jul 22](../wiki/arena_stats/muskmelon/muskmelon_19_Jul_22.png)
+
+[Muskmelon 28 Jun 22](../wiki/arena_stats/muskmelon/muskmelon_28_Jun_22.png)
 
 ### Hans
 [Hans 12 Jul 22](../wiki/arena_stats/hans/hans_12_Jul_22.png)
@@ -42,9 +66,6 @@ Past Arena stats can be found under the Past Arena Section.
 [Light Wyvern 10 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_10_Mar_22.png)
 
 [Light Wyvern 8 Mar 22](../wiki/arena_stats/light_wyvern/light_wyvern_8_Mar_22.png)
-
-### Winter Shogun
-[Winter Shogun](../wiki/arena_stats/winter_shogun/winter_shogun_7_Jun_22.png)
 
 ### Orc Warriorness
 [Orc 3 Jun 22](../wiki/arena_stats/orc/orc_3_Jun_22.png)
@@ -84,15 +105,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Dark Goblin 26 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_26_Apr_22.png)
 
-### Sylvia
-[Sylvia 21 Apr 22](../wiki/arena_stats/sylvia/sylvia_21_Apr_22.png)
-
-[Sylvia 19 Apr 22](../wiki/arena_stats/sylvia/sylvia_19_Apr_22.png)
-
-[Sylvia 3 Feb 22](../wiki/arena_stats/sylvia/sylvia_3_Feb_22.png)
-
-[Sylvia 1 Feb 22](../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
-
 ### Deadly Wind Bunny
 [Deadly Wind Bunny 7 Apr 22](../wiki/arena_stats/wind_bunny/wind_bunny_7_Apr_22.png)
 
@@ -107,11 +119,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Water Alligator 22 Mar 22](../wiki/arena_stats/alligator/alligator_22_Mar_22.png)
 
-### Earth Specter
-[Earth Specter 25 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_25_Feb_22.png)
-
-[Earth Specter 22 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_22_Feb_22.png)
-
 ### Mega Giant Fire Toad
 [Mega Giant Fire Toad 10 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_10_Feb_22.png)
 
@@ -123,7 +130,13 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 17 Jul 22 (Hans)](../wiki/ranking/dcranking_17_Jul_22.png)
+![Discord Ranking 7 Aug 22 (Earth Specter)](../wiki/ranking/dcranking_7_Aug_22.png)
+
+[Discord Ranking 31 Jul 22 (Winter Shogun)](../wiki/ranking/dcranking_31_Jul_22.png)
+
+[Discord Ranking 24 Jul 22 (Muskmelon)](../wiki/ranking/dcranking_24_Jul_22.png)
+
+[Discord Ranking 17 Jul 22 (Hans)](../wiki/ranking/dcranking_17_Jul_22.png)
 
 [Discord Ranking 10 Jul 22 (Lightning Golem)](../wiki/ranking/dcranking_10_Jul_22.png)
 
