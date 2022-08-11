@@ -25,9 +25,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Earth Specter 22 Feb 22](../wiki/arena_stats/earth_specter/earth_specter_22_Feb_22.png)
 
 ### Winter Shogun
-[Winter Shogun](../wiki/arena_stats/winter_shogun/winter_shogun_26_Jul_22.png)
+[Winter Shogun 26 Jul 22](../wiki/arena_stats/winter_shogun/winter_shogun_26_Jul_22.png)
 
-[Winter Shogun](../wiki/arena_stats/winter_shogun/winter_shogun_7_Jun_22.png)
+[Winter Shogun 7 Jun 22](../wiki/arena_stats/winter_shogun/winter_shogun_7_Jun_22.png)
 
 ### Muskmelon
 [Muskmelon 19 Jul 22](../wiki/arena_stats/muskmelon/muskmelon_19_Jul_22.png)
