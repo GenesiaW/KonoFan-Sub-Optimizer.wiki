@@ -4,11 +4,24 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena Sylvia (8 Aug 22)
-![Sylvia 10 Aug 22](../wiki/arena_stats/sylvia/sylvia_10_Aug_22.png)
+## Current Arena: Lightning Golem (15 Aug 22)
+![Lightning Golem 17 Aug 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Aug_22.png)
 
 ## Past Arena
+### Lightning Golem
+[Lightning Golem 6 Jul 22](../wiki/arena_stats/lightning_golem/lightning_golem_6_Jul_22.png)
+
+[Lightning Golem 27 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_27_May_22.png)
+
+[Lightning Golem 24 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_24_May_22.png)
+
+[Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
+
+[Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
+
 ### Sylvia
+[Sylvia 10 Aug 22](../wiki/arena_stats/sylvia/sylvia_10_Aug_22.png)
+
 [Sylvia 21 Apr 22](../wiki/arena_stats/sylvia/sylvia_21_Apr_22.png)
 
 [Sylvia 19 Apr 22](../wiki/arena_stats/sylvia/sylvia_19_Apr_22.png)
@@ -44,17 +57,6 @@ Past Arena stats can be found under the Past Arena Section.
 [Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
 
 [Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
-
-### Lightning Golem
-[Lightning Golem 6 Jul 22](../wiki/arena_stats/lightning_golem/lightning_golem_6_Jul_22.png)
-
-[Lightning Golem 27 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_27_May_22.png)
-
-[Lightning Golem 24 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_24_May_22.png)
-
-[Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
-
-[Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
 
 ### Light Wyvern
 [Light Wyvern 17 Jun 22](../wiki/arena_stats/light_wyvern/light_wyvern_17_Jun_22.png)
@@ -130,7 +132,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 7 Aug 22 (Earth Specter)](../wiki/ranking/dcranking_7_Aug_22.png)
+[Discord Ranking 14 Aug 22 (Sylvia)](../wiki/ranking/dcranking_14_Aug_22.png)
+
+[Discord Ranking 7 Aug 22 (Earth Specter)](../wiki/ranking/dcranking_7_Aug_22.png)
 
 [Discord Ranking 31 Jul 22 (Winter Shogun)](../wiki/ranking/dcranking_31_Jul_22.png)
 
