@@ -4,11 +4,18 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena: Lightning Golem (15 Aug 22)
-![Lightning Golem 17 Aug 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Aug_22.png)
+## Current Arena: Instakill Lightning Bear (5 Sep 22)
 
 ## Past Arena
+### Fortress Golem
+[Fortress Golem 24 Aug 22](../wiki/arena_stats/fortress_golem/fortress_golem_30_Aug_22.png)
+
+### Princess Runner
+[Princess Runner 24 Aug 22](../wiki/arena_stats/princess_runner/princess_runner_24_Aug_22.png)
+
 ### Lightning Golem
+[Lightning Golem 17 Aug 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Aug_22.png)
+
 [Lightning Golem 6 Jul 22](../wiki/arena_stats/lightning_golem/lightning_golem_6_Jul_22.png)
 
 [Lightning Golem 27 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_27_May_22.png)
@@ -132,6 +139,12 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
+[Discord Ranking 4 Sep 22 (Fortress Golem)](../wiki/ranking/dcranking_4_Sep_22.png)
+
+[Discord Ranking 28 Aug 22 (Princess Runner)](../wiki/ranking/dcranking_28_Aug_22.png)
+
+[Discord Ranking 21 Aug 22 (Lightning Golem)](../wiki/ranking/dcranking_21_Aug_22.png)
+
 [Discord Ranking 14 Aug 22 (Sylvia)](../wiki/ranking/dcranking_14_Aug_22.png)
 
 [Discord Ranking 7 Aug 22 (Earth Specter)](../wiki/ranking/dcranking_7_Aug_22.png)
