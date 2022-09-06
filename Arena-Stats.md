@@ -5,6 +5,7 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 Past Arena stats can be found under the Past Arena Section.
 
 ## Current Arena: Instakill Lightning Bear (5 Sep 22)
+![Instakill Lightning Bear 5 Sep 22](../wiki/arena_stats/instakill_bear/instakill_bear_6_Sep_22.png)
 
 ## Past Arena
 ### Fortress Golem
