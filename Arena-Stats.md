@@ -9,7 +9,7 @@ Past Arena stats can be found under the Past Arena Section.
 
 ## Past Arena
 ### Fortress Golem
-[Fortress Golem 24 Aug 22](../wiki/arena_stats/fortress_golem/fortress_golem_30_Aug_22.png)
+[Fortress Golem 30 Aug 22](../wiki/arena_stats/fortress_golem/fortress_golem_30_Aug_22.png)
 
 ### Princess Runner
 [Princess Runner 24 Aug 22](../wiki/arena_stats/princess_runner/princess_runner_24_Aug_22.png)
