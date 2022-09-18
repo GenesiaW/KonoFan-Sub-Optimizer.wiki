@@ -4,10 +4,25 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena: Instakill Lightning Bear (5 Sep 22)
-![Instakill Lightning Bear 5 Sep 22](../wiki/arena_stats/instakill_bear/instakill_bear_6_Sep_22.png)
+## Current Arena: Midlevel Water Bane (19 Sep 22)
+
 
 ## Past Arena
+### Midlevel Water Bane
+![Midlevel Water Bane 20 May 22](../wiki/arena_stats/waterbane/waterbane_20_May_22.png)
+
+[Midlevel Water Bane 17 May 22](../wiki/arena_stats/waterbane/waterbane_17_May_22.png)
+
+[Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
+
+[Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
+
+### Giant Earthworm
+[Giant Earthworm 13 Sep 22](../wiki/arena_stats/earthworm/giant_earthworm_13_Sep_22.png)
+
+###  Instakill Lightning Bear
+[Instakill Lightning Bear 6 Sep 22](../wiki/arena_stats/instakill_bear/instakill_bear_6_Sep_22.png)
+
 ### Fortress Golem
 [Fortress Golem 30 Aug 22](../wiki/arena_stats/fortress_golem/fortress_golem_30_Aug_22.png)
 
@@ -86,17 +101,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Orc 12 Apr 22](../wiki/arena_stats/orc/orc_12_Apr_22.png)
 
-
-
-### Midlevel Water Bane
-[Midlevel Water Bane 20 May 22](../wiki/arena_stats/waterbane/waterbane_20_May_22.png)
-
-[Midlevel Water Bane 17 May 22](../wiki/arena_stats/waterbane/waterbane_17_May_22.png)
-
-[Midlevel Water Bane 27 Jan 22](../wiki/arena_stats/waterbane/waterbane_27_Jan_22.png)
-
-[Midlevel Water Bane 25 Jan 22](../wiki/arena_stats/waterbane/waterbane_25_Jan_22.png)
-
 ### Queen Golem
 [Queen Golem 14 May 22](../wiki/arena_stats/queen_golem/queengolem_14_May_22.png)
 
@@ -140,6 +144,10 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
+![Discord Ranking 18 Sep 22 (Giant Earthworm)](../wiki/ranking/dcranking_18_Sep_22.png)
+
+[Discord Ranking 11 Sep 22 (Instakill Lightning Bear)](../wiki/ranking/dcranking_11_Sep_22.png)
+
 [Discord Ranking 4 Sep 22 (Fortress Golem)](../wiki/ranking/dcranking_4_Sep_22.png)
 
 [Discord Ranking 28 Aug 22 (Princess Runner)](../wiki/ranking/dcranking_28_Aug_22.png)
