@@ -126,5 +126,6 @@ discord_mapping={
     501177726356:"Ryan-#8150",
     108892094413:"BruteForce19#7240",
     310814680631:"Player10001#8228",
-    676199401532:"Count Damien of Brandenburg#8004"
+    676199401532:"Count Damien of Brandenburg#8004",
+    637825469382:"싼2#1268",
 }
