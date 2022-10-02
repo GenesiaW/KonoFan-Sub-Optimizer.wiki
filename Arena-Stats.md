@@ -4,12 +4,24 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena: Midlevel Water Bane (19 Sep 22)
-
+## Current Arena: Deadly Wind Bunny (26 Sep 22)
+![Deadly Wind Bunny 27 Sep 22](../wiki/arena_stats/wind_bunny/wind_bunny_27_Sep_22.png)
 
 ## Past Arena
+### Deadly Wind Bunny
+[Deadly Wind Bunny 7 Apr 22](../wiki/arena_stats/wind_bunny/wind_bunny_7_Apr_22.png)
+
+[Deadly Wind Bunny 5 Apr 22](../wiki/arena_stats/wind_bunny/wind_bunny_5_Apr_22.png)
+
+[Deadly Wind Bunny 18 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_18_Feb_22.png)
+
+[Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
+
+
 ### Midlevel Water Bane
-![Midlevel Water Bane 20 May 22](../wiki/arena_stats/waterbane/waterbane_20_May_22.png)
+[Midlevel Water Bane 20 Sep 22](../wiki/arena_stats/waterbane/waterbane_20_Sep_22.png)
+
+[Midlevel Water Bane 20 May 22](../wiki/arena_stats/waterbane/waterbane_20_May_22.png)
 
 [Midlevel Water Bane 17 May 22](../wiki/arena_stats/waterbane/waterbane_17_May_22.png)
 
@@ -119,15 +131,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Dark Goblin 26 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_26_Apr_22.png)
 
-### Deadly Wind Bunny
-[Deadly Wind Bunny 7 Apr 22](../wiki/arena_stats/wind_bunny/wind_bunny_7_Apr_22.png)
-
-[Deadly Wind Bunny 5 Apr 22](../wiki/arena_stats/wind_bunny/wind_bunny_5_Apr_22.png)
-
-[Deadly Wind Bunny 18 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_18_Feb_22.png)
-
-[Deadly Wind Bunny 15 Feb 22](../wiki/arena_stats/wind_bunny/wind_bunny_15_Feb_22.png)
-
 ### Water Alligator
 [Water Alligator 24 Mar 22](../wiki/arena_stats/alligator/alligator_24_Mar_22.png)
 
@@ -144,7 +147,9 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 18 Sep 22 (Giant Earthworm)](../wiki/ranking/dcranking_18_Sep_22.png)
+![Discord Ranking 25 Sep 22 (Midlevel Water Bane)](../wiki/ranking/dcranking_25_Sep_22.png)
+
+[Discord Ranking 18 Sep 22 (Giant Earthworm)](../wiki/ranking/dcranking_18_Sep_22.png)
 
 [Discord Ranking 11 Sep 22 (Instakill Lightning Bear)](../wiki/ranking/dcranking_11_Sep_22.png)
 
