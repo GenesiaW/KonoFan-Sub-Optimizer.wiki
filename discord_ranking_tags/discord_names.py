@@ -129,4 +129,5 @@ discord_mapping={
     676199401532:"Count Damien of Brandenburg#8004",
     637825469382:"싼2#1268",
     854388871660:"iluvpork#7427",
+    6987526887:"panic#3783"
 }
