@@ -4,11 +4,44 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena: Deadly Wind Bunny (26 Sep 22)
-![Deadly Wind Bunny 27 Sep 22](../wiki/arena_stats/wind_bunny/wind_bunny_27_Sep_22.png)
+## Current Arena: Giant Corn (24 Oct 22)
+
 
 ## Past Arena
+### Sylvia
+![Sylvia 18 Oct 22](../wiki/arena_stats/sylvia/sylvia_18_Oct_22.png)
+
+[Sylvia 10 Aug 22](../wiki/arena_stats/sylvia/sylvia_10_Aug_22.png)
+
+[Sylvia 21 Apr 22](../wiki/arena_stats/sylvia/sylvia_21_Apr_22.png)
+
+[Sylvia 19 Apr 22](../wiki/arena_stats/sylvia/sylvia_19_Apr_22.png)
+
+[Sylvia 3 Feb 22](../wiki/arena_stats/sylvia/sylvia_3_Feb_22.png)
+
+[Sylvia 1 Feb 22](../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
+
+### Queen Golem
+[Queen Golem 11 Oct 22](../wiki/arena_stats/queen_golem/queengolem_11_Oct_22.png)
+
+[Queen Golem 14 May 22](../wiki/arena_stats/queen_golem/queengolem_14_May_22.png)
+
+[Queen Golem 10 May 22](../wiki/arena_stats/queen_golem/queengolem_10_May_22.png)
+
+[Queen Golem 31 Mar 22](../wiki/arena_stats/queen_golem/queengolem_31_Mar_22.png)
+
+[Queen Golem 29 Mar 22](../wiki/arena_stats/queen_golem/queengolem_29_Mar_22.png)
+
+[Queen Golem 13 Jan 22](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
+
+[Queen Golem 11 Jan 22](../wiki/arena_stats/queen_golem/queengolem_11_Jan_22.png)
+
+### Verdia
+[Verdia 4 Oct 22](../wiki/arena_stats/verdia/verdia_4_Oct_22.png)
+
 ### Deadly Wind Bunny
+[Deadly Wind Bunny 27 Sep 22](../wiki/arena_stats/wind_bunny/wind_bunny_27_Sep_22.png)
+
 [Deadly Wind Bunny 7 Apr 22](../wiki/arena_stats/wind_bunny/wind_bunny_7_Apr_22.png)
 
 [Deadly Wind Bunny 5 Apr 22](../wiki/arena_stats/wind_bunny/wind_bunny_5_Apr_22.png)
@@ -53,17 +86,6 @@ Past Arena stats can be found under the Past Arena Section.
 [Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
 
 [Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
-
-### Sylvia
-[Sylvia 10 Aug 22](../wiki/arena_stats/sylvia/sylvia_10_Aug_22.png)
-
-[Sylvia 21 Apr 22](../wiki/arena_stats/sylvia/sylvia_21_Apr_22.png)
-
-[Sylvia 19 Apr 22](../wiki/arena_stats/sylvia/sylvia_19_Apr_22.png)
-
-[Sylvia 3 Feb 22](../wiki/arena_stats/sylvia/sylvia_3_Feb_22.png)
-
-[Sylvia 1 Feb 22](../wiki/arena_stats/sylvia/sylvia_1_Feb_22.png)
 
 ### Earth Specter
 [Earth Specter 2 Aug 22](../wiki/arena_stats/earth_specter/earth_specter_2_Aug_22.png)
@@ -113,19 +135,6 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Orc 12 Apr 22](../wiki/arena_stats/orc/orc_12_Apr_22.png)
 
-### Queen Golem
-[Queen Golem 14 May 22](../wiki/arena_stats/queen_golem/queengolem_14_May_22.png)
-
-[Queen Golem 10 May 22](../wiki/arena_stats/queen_golem/queengolem_10_May_22.png)
-
-[Queen Golem 31 Mar 22](../wiki/arena_stats/queen_golem/queengolem_31_Mar_22.png)
-
-[Queen Golem 29 Mar 22](../wiki/arena_stats/queen_golem/queengolem_29_Mar_22.png)
-
-[Queen Golem 13 Jan 22](../wiki/arena_stats/queen_golem/queengolem_13_Jan_22.png)
-
-[Queen Golem 11 Jan 22](../wiki/arena_stats/queen_golem/queengolem_11_Jan_22.png)
-
 ### Elite Dark Goblin
 [Dark Goblin 28 Apr 22](../wiki/arena_stats/dark_goblin/dark_goblin_28_Apr_22.png)
 
@@ -147,7 +156,13 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 25 Sep 22 (Midlevel Water Bane)](../wiki/ranking/dcranking_25_Sep_22.png)
+![Discord Ranking 16 Oct 22 (Queen Golem)](../wiki/ranking/dcranking_16_Oct_22.png)
+
+[Discord Ranking 9 Oct 22 (Verdia)](../wiki/ranking/dcranking_09_Oct_22.png)
+
+[Discord Ranking 2 Oct 22 (Deadly Wind Bunny)](../wiki/ranking/dcranking_02_Oct_22.png)
+
+[Discord Ranking 25 Sep 22 (Midlevel Water Bane)](../wiki/ranking/dcranking_25_Sep_22.png)
 
 [Discord Ranking 18 Sep 22 (Giant Earthworm)](../wiki/ranking/dcranking_18_Sep_22.png)
 
