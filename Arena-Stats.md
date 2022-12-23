@@ -4,12 +4,64 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena: Giant Corn (24 Oct 22)
-
-
+## Current Arena: Flame Kraken (19 Dec 22)
+![Arena Stats 20 Dec 22](../wiki/arena_stats/arena_stats_20_Dec_22.png)
 ## Past Arena
+### Lightning Wyvern
+[Arena Stats 14 Dec 22](../wiki/arena_stats/arena_stats_14_Dec_22.png)
+
+### Hans
+[Arena Stats 29 Nov 22](../wiki/arena_stats/arena_stats_29_Nov_22.png)
+
+[Hans 12 Jul 22](../wiki/arena_stats/hans/hans_12_Jul_22.png)
+
+[Hans 3 Mar 22](../wiki/arena_stats/hans/hans_3_Mar_22.png)
+
+[Hans 1 Mar 22](../wiki/arena_stats/hans/hans_1_Mar_22.png)
+
+[Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
+
+[Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
+
+### Princess Runner
+[Arena Stats 22 Nov 22](../wiki/arena_stats/arena_stats_22_Nov_22.png)
+
+[Princess Runner 24 Aug 22](../wiki/arena_stats/princess_runner/princess_runner_24_Aug_22.png)
+
+### Muskmelon
+[Arena Stats 15 Nov 22](../wiki/arena_stats/arena_stats_15_Nov_22.png)
+
+[Muskmelon 19 Jul 22](../wiki/arena_stats/muskmelon/muskmelon_19_Jul_22.png)
+
+[Muskmelon 28 Jun 22](../wiki/arena_stats/muskmelon/muskmelon_28_Jun_22.png)
+
+### Mega Giant Fire Toad
+[Arena Stats 08 Nov 22](../wiki/arena_stats/arena_stats_08_Nov_22.png)
+
+[Mega Giant Fire Toad 10 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_10_Feb_22.png)
+
+[Mega Giant Fire Toad 8 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_8_Feb_22.png)
+
+### Lightning Golem
+[Arena Stats 01 Nov 22](../wiki/arena_stats/arena_stats_01_Nov_22.png)
+
+[Lightning Golem 17 Aug 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Aug_22.png)
+
+[Lightning Golem 6 Jul 22](../wiki/arena_stats/lightning_golem/lightning_golem_6_Jul_22.png)
+
+[Lightning Golem 27 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_27_May_22.png)
+
+[Lightning Golem 24 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_24_May_22.png)
+
+[Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
+
+[Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
+
+### Giant Corn
+[Giant Corn 25 Oct 22](../wiki/arena_stats/giant_corn/giant_corn_25_Oct_22.png)
+
 ### Sylvia
-![Sylvia 18 Oct 22](../wiki/arena_stats/sylvia/sylvia_18_Oct_22.png)
+[Sylvia 18 Oct 22](../wiki/arena_stats/sylvia/sylvia_18_Oct_22.png)
 
 [Sylvia 10 Aug 22](../wiki/arena_stats/sylvia/sylvia_10_Aug_22.png)
 
@@ -71,22 +123,6 @@ Past Arena stats can be found under the Past Arena Section.
 ### Fortress Golem
 [Fortress Golem 30 Aug 22](../wiki/arena_stats/fortress_golem/fortress_golem_30_Aug_22.png)
 
-### Princess Runner
-[Princess Runner 24 Aug 22](../wiki/arena_stats/princess_runner/princess_runner_24_Aug_22.png)
-
-### Lightning Golem
-[Lightning Golem 17 Aug 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Aug_22.png)
-
-[Lightning Golem 6 Jul 22](../wiki/arena_stats/lightning_golem/lightning_golem_6_Jul_22.png)
-
-[Lightning Golem 27 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_27_May_22.png)
-
-[Lightning Golem 24 May 22](../wiki/arena_stats/lightning_golem/lightning_golem_24_May_22.png)
-
-[Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
-
-[Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
-
 ### Earth Specter
 [Earth Specter 2 Aug 22](../wiki/arena_stats/earth_specter/earth_specter_2_Aug_22.png)
 
@@ -98,22 +134,6 @@ Past Arena stats can be found under the Past Arena Section.
 [Winter Shogun 26 Jul 22](../wiki/arena_stats/winter_shogun/winter_shogun_26_Jul_22.png)
 
 [Winter Shogun 7 Jun 22](../wiki/arena_stats/winter_shogun/winter_shogun_7_Jun_22.png)
-
-### Muskmelon
-[Muskmelon 19 Jul 22](../wiki/arena_stats/muskmelon/muskmelon_19_Jul_22.png)
-
-[Muskmelon 28 Jun 22](../wiki/arena_stats/muskmelon/muskmelon_28_Jun_22.png)
-
-### Hans
-[Hans 12 Jul 22](../wiki/arena_stats/hans/hans_12_Jul_22.png)
-
-[Hans 3 Mar 22](../wiki/arena_stats/hans/hans_3_Mar_22.png)
-
-[Hans 1 Mar 22](../wiki/arena_stats/hans/hans_1_Mar_22.png)
-
-[Hans 20 Jan 22](../wiki/arena_stats/hans/hans_20_Jan_22.png)
-
-[Hans 18 Jan 22](../wiki/arena_stats/hans/hans_18_Jan_22.png)
 
 ### Light Wyvern
 [Light Wyvern 17 Jun 22](../wiki/arena_stats/light_wyvern/light_wyvern_17_Jun_22.png)
@@ -145,18 +165,31 @@ Past Arena stats can be found under the Past Arena Section.
 
 [Water Alligator 22 Mar 22](../wiki/arena_stats/alligator/alligator_22_Mar_22.png)
 
-### Mega Giant Fire Toad
-[Mega Giant Fire Toad 10 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_10_Feb_22.png)
-
-[Mega Giant Fire Toad 8 Feb 22](../wiki/arena_stats/fire_toad/fire_toad_8_Feb_22.png)
-
 ### Grand Lightning Wizard
 [Grand Lightning Wizard 9 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_9_Jan_22.png)
 
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 16 Oct 22 (Queen Golem)](../wiki/ranking/dcranking_16_Oct_22.png)
+![Discord Ranking 18 Dec 22 (Lightning Wyvern)](../wiki/ranking/dcranking_18_Dec_22.png)
+
+[Discord Ranking 11 Dec 22 (Light Blood Fang)](../wiki/ranking/dcranking_11_Dec_22.png)
+
+[Discord Ranking 04 Dec 22 (Hans)](../wiki/ranking/dcranking_04_Dec_22.png)
+
+[Discord Ranking 27 Nov 22 (Princess Runner)](../wiki/ranking/dcranking_27_Nov_22.png)
+
+[Discord Ranking 20 Nov 22 (Muskmelon)](../wiki/ranking/dcranking_20_Nov_22.png)
+
+[Discord Ranking 13 Nov 22 (Mega Giant Fire Toad)](../wiki/ranking/dcranking_13_Nov_22.png)
+
+[Discord Ranking 06 Nov 22 (Lightning Golem)](../wiki/ranking/dcranking_06_Nov_22.png)
+
+[Discord Ranking 30 Oct 22 (Giant Corn)](../wiki/ranking/dcranking_30_Oct_22.png)
+
+[Discord Ranking 23 Oct 22 (Sylvia)](../wiki/ranking/dcranking_23_Oct_22.png)
+
+[Discord Ranking 16 Oct 22 (Queen Golem)](../wiki/ranking/dcranking_16_Oct_22.png)
 
 [Discord Ranking 9 Oct 22 (Verdia)](../wiki/ranking/dcranking_09_Oct_22.png)
 

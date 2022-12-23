@@ -136,4 +136,5 @@ discord_mapping={
     932040553973:"MioAlt#0565",
     698559690063:"Frieza#6985",
     543918474536:"Kumiko ☆#3985",
+    786249219290:"American Kazuma#4260",
 }
