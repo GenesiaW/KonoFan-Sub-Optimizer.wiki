@@ -4,9 +4,16 @@ To participate in the Unofficial Discord Ranking, please ensure that you are in 
 
 Past Arena stats can be found under the Past Arena Section.
 
-## Current Arena: Flame Kraken (19 Dec 22)
-![Arena Stats 20 Dec 22](../wiki/arena_stats/arena_stats_20_Dec_22.png)
+## Current Arena: Giant Corn (26 Dec 22)
+![Arena Stats 27 Dec 22](../wiki/arena_stats/arena_stats_27_Dec_22.png)
+
 ## Past Arena
+### Giant Corn
+![Giant Corn 25 Oct 22](../wiki/arena_stats/giant_corn/giant_corn_25_Oct_22.png)
+
+### Flame Kraken
+[Arena Stats 20 Dec 22](../wiki/arena_stats/arena_stats_20_Dec_22.png)
+
 ### Lightning Wyvern
 [Arena Stats 14 Dec 22](../wiki/arena_stats/arena_stats_14_Dec_22.png)
 
@@ -56,9 +63,6 @@ Past Arena stats can be found under the Past Arena Section.
 [Lightning Golem 17 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_17_Mar_22.png)
 
 [Lightning Golem 15 Mar 22](../wiki/arena_stats/lightning_golem/lightning_golem_15_Mar_22.png)
-
-### Giant Corn
-[Giant Corn 25 Oct 22](../wiki/arena_stats/giant_corn/giant_corn_25_Oct_22.png)
 
 ### Sylvia
 [Sylvia 18 Oct 22](../wiki/arena_stats/sylvia/sylvia_18_Oct_22.png)
