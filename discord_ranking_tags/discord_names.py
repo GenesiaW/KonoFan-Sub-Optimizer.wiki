@@ -138,4 +138,5 @@ discord_mapping={
     786249219290:"American Kazuma#4260",
     45953313013:"SnowMan#3551",
     360938432909:"MaiV2#0001",
+    639850687752:"a whole horse#7387",
 }

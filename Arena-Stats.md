@@ -1,15 +1,15 @@
-Arena stats can be found here. For the current arena, the stats will be updated on Tuesdays and Thursdays.
+Archived Arena stats can be found here. Do note that the arena stats are no longer being updated. To get the latest arena stats please join the following [server](https://discord.com/invite/ascYu9e) .
 
-To participate in the Unofficial Discord Ranking, please ensure that you are in the [server](https://discord.com/invite/ascYu9e) and fill up this [form](https://forms.gle/9ps9J2Usbzw3tQaJA).  
-
-Past Arena stats can be found under the Past Arena Section.
-
-## Current Arena: Giant Corn (26 Dec 22)
-![Arena Stats 27 Dec 22](../wiki/arena_stats/arena_stats_27_Dec_22.png)
+To participate in the Unofficial Discord Ranking, please ensure that you are in the [server](https://discord.com/invite/ascYu9e) and use the `/myinfo` command.
 
 ## Past Arena
+### Troll Darkness Warrior
+[Arena Stats 03 Jan 23](../wiki/arena_stats/arena_stats_03_Jan_23.png)
+
 ### Giant Corn
-![Giant Corn 25 Oct 22](../wiki/arena_stats/giant_corn/giant_corn_25_Oct_22.png)
+[Arena Stats 27 Dec 22](../wiki/arena_stats/arena_stats_27_Dec_22.png)
+
+[Giant Corn 25 Oct 22](../wiki/arena_stats/giant_corn/giant_corn_25_Oct_22.png)
 
 ### Flame Kraken
 [Arena Stats 20 Dec 22](../wiki/arena_stats/arena_stats_20_Dec_22.png)
@@ -175,7 +175,11 @@ Past Arena stats can be found under the Past Arena Section.
 [Grand Lightning Wizard 7 Jan 22](../wiki/arena_stats/grand_lightning_wizard/wizlightning_7_Jan_22.png)
 
 ## Unofficial Discord Ranking
-![Discord Ranking 25 Dec 22 (Flame Kraken)](../wiki/ranking/dcranking_25_Dec_22.png)
+[Discord Ranking 08 Jan 22 (Troll Darkness Warrior)](../wiki/ranking/dcranking_08_Jan_23.png)
+
+[Discord Ranking 01 Jan 22 (Giant Corn)](../wiki/ranking/dcranking_01_Jan_23.png)
+
+[Discord Ranking 25 Dec 22 (Flame Kraken)](../wiki/ranking/dcranking_25_Dec_22.png)
 
 [Discord Ranking 18 Dec 22 (Lightning Wyvern)](../wiki/ranking/dcranking_18_Dec_22.png)
 
